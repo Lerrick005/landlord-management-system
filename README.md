@@ -7,7 +7,7 @@
 ![CSS](https://img.shields.io/badge/CSS-UI_Styling-1572B6?logo=css3&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)
 
-## 📖 Overview
+##  Overview
 
 The **Landlord Management System** is a Java-based desktop application built to simplify property management for landlords. It replaces manual tracking (like spreadsheets or paper records) with a centralized digital system to manage room allocations and tenant lifecycles.
 
